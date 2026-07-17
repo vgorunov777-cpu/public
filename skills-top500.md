@@ -49,7 +49,7 @@
 | 43 | [azure-kubernetes](https://www.skills.sh/microsoft/azure-skills/azure-kubernetes) | microsoft/azure-skills | 284.1K | AKS (Azure Kubernetes Service): деплой, масштабирование, мониторинг, безопасность кластеров |
 | 44 | [brainstorming](https://www.skills.sh/obra/superpowers/brainstorming) | obra/superpowers | 281.2K | мозговые штурмы: генерация идей, кластеризация, голосование, выбор лучших решений, фасилитация |
 | 45 | [ui-ux-pro-max](https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max) | nextlevelbuilder/ui-ux-pro-max-skill | 269.7K | продвинутый UI/UX-дизайн: микро-анимации, градиенты, морфизмы, стеклянные эффекты, luxury-стиль, прототипирование |
-| 46 | [Skill Vetter](https://clawhub.ai/skill-vetter/skills/skill-vetter) | skill-vetter | 264.9K | Skill Vetter: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 46 | [Skill Vetter](https://clawhub.ai/search?q=skill-vetter) | skill-vetter | 264.9K | Skill Vetter: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 47 | [design-taste-frontend](https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend) | leonxlnx/taste-skill | 261.8K | фронтенд с дизайнерским вкусом: типографика, воздух и отступы, визуальные детали, композиция, стиль |
 | 48 | [azure-cost](https://www.skills.sh/microsoft/azure-skills/azure-cost) | microsoft/azure-skills | 259.5K | Azure Cost Management: оптимизация облачных расходов, бюджеты, Reserved Instances, FinOps-практики |
 | 49 | [teach](https://www.skills.sh/mattpocock/skills/teach) | mattpocock/skills | 253.1K | обучение и менторство: адаптация под уровень слушателя, примеры из реальной жизни, метафоры, проверка понимания |
@@ -67,13 +67,13 @@
 | 61 | [azure-cost-optimization](https://www.skills.sh/microsoft/azure-skills/azure-cost-optimization) | microsoft/azure-skills | 208.5K | Azure: Savings Plans, Reserved Instances, rightsizing, FinOps, оптимизация затрат |
 | 62 | [hyperframes-registry](https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry) | heygen-com/hyperframes | 207.1K | HyperFrames Registry: каталог шаблонов и пресетов для программного создания видео |
 | 63 | [high-end-visual-design](https://www.skills.sh/leonxlnx/taste-skill/high-end-visual-design) | leonxlnx/taste-skill | 204.4K | премиальный визуальный дизайн: luxury-стили, органические формы, дорогие текстуры и материалы |
-| 64 | [Self-Improving + Proactive Agent](https://clawhub.ai/self-improving/skills/self-improving) | self-improving | 204.4K | Self-Improving + Proactive Agent: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 64 | [Self-Improving + Proactive Agent](https://clawhub.ai/search?q=self-improving) | self-improving | 204.4K | Self-Improving + Proactive Agent: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 65 | [airunway-aks-setup](https://www.skills.sh/microsoft/azure-skills/airunway-aks-setup) | microsoft/azure-skills | 204.1K | AirRunway + AKS: автоматизированная настройка Kubernetes на Azure, CI/CD-пайплайны |
 | 66 | [lark-note](https://www.skills.sh/site/open.feishu.cn/lark-note) | site/open.feishu.cn | 203.1K | Lark/Feishu Notes: заметки, теги, организация знаний, шаблоны, публикация и шаринг |
 | 67 | [redesign-existing-projects](https://www.skills.sh/leonxlnx/taste-skill/redesign-existing-projects) | leonxlnx/taste-skill | 201.1K | редизайн существующих проектов: аудит UI, улучшение без переписывания, эволюционные изменения |
 | 68 | [grilling](https://www.skills.sh/mattpocock/skills/grilling) | mattpocock/skills | 197.8K | множественный code review для команды: параллельная проверка кода, метрики качества |
 | 69 | [impeccable](https://www.skills.sh/pbakaus/impeccable/impeccable) | pbakaus/impeccable | 195.7K | дизайн-ревью: проверка отступов, типографики, анимаций, цветов, композиции и UI-деталей |
-| 70 | [ontology](https://clawhub.ai/ontology/skills/ontology) | ontology | 193.5K | типизированный граф знаний для AI-агента: структурированная память, семантические связи между понятиями |
+| 70 | [ontology](https://clawhub.ai/search?q=ontology) | ontology | 193.5K | типизированный граф знаний для AI-агента: структурированная память, семантические связи между понятиями |
 | 71 | [cavecrew](https://www.skills.sh/juliusbrussee/caveman/cavecrew) | juliusbrussee/caveman | 193.3K | координация команды: распределение задач, статусы, коммуникация и синхронизация |
 | 72 | [Github](https://clawhub.ai/steipete/skills/github) | github | 193.2K | Github: разработка — код, CI/CD, DevOps, инструменты, best practices |
 | 73 | [caveman-stats](https://www.skills.sh/juliusbrussee/caveman/caveman-stats) | juliusbrussee/caveman | 193.0K | статистика кодовой базы: метрики, тренды, аналитика, визуализация изменений |
@@ -83,7 +83,7 @@
 | 77 | [writing-plans](https://www.skills.sh/obra/superpowers/writing-plans) | obra/superpowers | 187.0K | планирование работ: декомпозиция задач, оценка рисков, чекпоинты, таймлайны, milestones |
 | 78 | [using-superpowers](https://www.skills.sh/obra/superpowers/using-superpowers) | obra/superpowers | 185.5K | коллекция Obra Superpowers: обзор всех доступных скилов и инструкции по их применению |
 | 79 | [domain-modeling](https://www.skills.sh/mattpocock/skills/domain-modeling) | mattpocock/skills | 184.8K | Domain-Driven Design: bounded contexts, агрегаты, domain events, команды, value objects |
-| 80 | [SkillScan](https://clawhub.ai/skillscan/skills/skillscan) | skillscan | 179.6K | SkillScan: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 80 | [SkillScan](https://clawhub.ai/search?q=skillscan) | skillscan | 179.6K | SkillScan: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 81 | [codebase-design](https://www.skills.sh/mattpocock/skills/codebase-design) | mattpocock/skills | 179.0K | структура кода: модули, слои, абстракции, принципы организации кодовой базы |
 | 82 | [full-output-enforcement](https://www.skills.sh/leonxlnx/taste-skill/full-output-enforcement) | leonxlnx/taste-skill | 178.7K | принудительный полный вывод AI без сокращений и пропусков — никаких "...", только полный ответ |
 | 83 | [entra-agent-id](https://www.skills.sh/microsoft/azure-skills/entra-agent-id) | microsoft/azure-skills | 178.3K | Microsoft Entra ID: managed identities, RBAC, условный доступ, identity governance |
@@ -114,7 +114,7 @@
 | 108 | [docx](https://www.skills.sh/anthropics/skills/docx) | anthropics/skills | 152.2K | Word (DOCX): создание писем, отчётов, договоров с форматированием через python-docx |
 | 109 | [implement](https://www.skills.sh/mattpocock/skills/implement) | mattpocock/skills | 151.2K | implement: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
 | 110 | [imagegen-frontend-mobile](https://www.skills.sh/leonxlnx/taste-skill/imagegen-frontend-mobile) | leonxlnx/taste-skill | 150.0K | генерация изображений для мобильных: UI-элементы, иконки, сплэши |
-| 111 | [Agent Browser](https://clawhub.ai/agent-browser-clawdbot/skills/agent-browser-clawdbot) | agent-browser-clawdbot | 148.8K | Agent Browser: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 111 | [Agent Browser](https://clawhub.ai/search?q=agent-browser-clawdbot) | agent-browser-clawdbot | 148.8K | Agent Browser: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 112 | [design-an-interface](https://www.skills.sh/mattpocock/skills/design-an-interface) | mattpocock/skills | 148.4K | design-an-interface: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
 | 113 | [subagent-driven-development](https://www.skills.sh/obra/superpowers/subagent-driven-development) | obra/superpowers | 148.1K | разработка через суб-агентов: параллельное выполнение задач AI-агентами |
 | 114 | [verification-before-completion](https://www.skills.sh/obra/superpowers/verification-before-completion) | obra/superpowers | 146.5K | verification-before-completion: Obra Superpowers — продвинутые техники: архитектура, TDD, отладка, планирование |
@@ -138,7 +138,7 @@
 | 132 | [xlsx](https://www.skills.sh/anthropics/skills/xlsx) | anthropics/skills | 134.7K | xlsx: Anthropic — создание и работа со скилами для Claude Code, best practices |
 | 133 | [edit-article](https://www.skills.sh/mattpocock/skills/edit-article) | mattpocock/skills | 134.5K | edit-article: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
 | 134 | [finishing-a-development-branch](https://www.skills.sh/obra/superpowers/finishing-a-development-branch) | obra/superpowers | 134.5K | finishing-a-development-branch: Obra Superpowers — продвинутые техники: архитектура, TDD, отладка, планирование |
-| 135 | [AdMapix](https://clawhub.ai/admapix/skills/admapix) | admapix | 132.4K | AdMapix: разработка — код, CI/CD, DevOps, инструменты, best practices |
+| 135 | [AdMapix](https://clawhub.ai/search?q=admapix) | admapix | 132.4K | AdMapix: разработка — код, CI/CD, DevOps, инструменты, best practices |
 | 136 | [setup-pre-commit](https://www.skills.sh/mattpocock/skills/setup-pre-commit) | mattpocock/skills | 132.3K | setup-pre-commit: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
 | 137 | [extract-design-system](https://www.skills.sh/arvindrk/extract-design-system/extract-design-system) | arvindrk/extract-design-system | 125.5K | extract-design-system: UI/UX дизайн — визуальные решения, стиль, композиция, пользовательский опыт |
 | 138 | [Humanizer](https://clawhub.ai/biostartechnology/skills/humanizer) | humanizer | 124.4K | Humanizer: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
@@ -146,7 +146,7 @@
 | 140 | [hyperframes-animation](https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation) | heygen-com/hyperframes | 122.7K | hyperframes-animation: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 141 | [hyperframes-core](https://www.skills.sh/heygen-com/hyperframes/hyperframes-core) | heygen-com/hyperframes | 120.4K | hyperframes-core: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 142 | [webapp-testing](https://www.skills.sh/anthropics/skills/webapp-testing) | anthropics/skills | 116.3K | webapp-testing: Anthropic — создание и работа со скилами для Claude Code, best practices |
-| 143 | [Nano Pdf](https://clawhub.ai/nano-pdf/skills/nano-pdf) | nano-pdf | 116.0K | Nano Pdf: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
+| 143 | [Nano Pdf](https://clawhub.ai/search?q=nano-pdf) | nano-pdf | 116.0K | Nano Pdf: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
 | 144 | [design-taste-frontend-v1](https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend-v1) | leonxlnx/taste-skill | 112.4K | design-taste-frontend-v1: дизайн-скилы Taste: UI/UX, визуальная эстетика, стиль, композиция, детали |
 | 145 | [marketing-psychology](https://www.skills.sh/coreyhaines31/marketingskills/marketing-psychology) | coreyhaines31/marketingskills | 112.3K | marketing-psychology: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 146 | [code-review](https://www.skills.sh/mattpocock/skills/code-review) | mattpocock/skills | 111.2K | code-review: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
@@ -166,19 +166,19 @@
 | 160 | [programmatic-seo](https://www.skills.sh/coreyhaines31/marketingskills/programmatic-seo) | coreyhaines31/marketingskills | 103.4K | programmatic-seo: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 161 | [motion-graphics](https://www.skills.sh/heygen-com/hyperframes/motion-graphics) | heygen-com/hyperframes | 103.2K | motion-graphics: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 162 | [pr-to-video](https://www.skills.sh/heygen-com/hyperframes/pr-to-video) | heygen-com/hyperframes | 101.8K | pr-to-video: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
-| 163 | [Tavily 搜索](https://clawhub.ai/openclaw-tavily-search/skills/openclaw-tavily-search) | openclaw-tavily-search | 100.7K | Tavily 搜索: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 163 | [Tavily 搜索](https://clawhub.ai/search?q=openclaw-tavily-search) | openclaw-tavily-search | 100.7K | Tavily 搜索: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 164 | [marketing-ideas](https://www.skills.sh/coreyhaines31/marketingskills/marketing-ideas) | coreyhaines31/marketingskills | 100.5K | marketing-ideas: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 165 | [media-use](https://www.skills.sh/heygen-com/hyperframes/media-use) | heygen-com/hyperframes | 100.3K | media-use: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
-| 166 | [PollyReach](https://clawhub.ai/pollyreach/skills/pollyreach) | pollyreach | 100.2K | PollyReach: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 166 | [PollyReach](https://clawhub.ai/search?q=pollyreach) | pollyreach | 100.2K | PollyReach: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 167 | [research](https://www.skills.sh/mattpocock/skills/research) | mattpocock/skills | 99.7K | research: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
 | 168 | [embedded-captions](https://www.skills.sh/heygen-com/hyperframes/embedded-captions) | heygen-com/hyperframes | 99.6K | embedded-captions: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 169 | [website-to-video](https://www.skills.sh/heygen-com/hyperframes/website-to-video) | heygen-com/hyperframes | 98.3K | website-to-video: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 170 | [azure-observability](https://www.skills.sh/microsoft/azure-skills/azure-observability) | microsoft/azure-skills | 98.2K | azure-observability: Microsoft Azure — облачные сервисы и инфраструктура, настройка, конфигурация, best practices |
 | 171 | [browser-act](https://www.skills.sh/browser-act/skills/browser-act) | browser-act/skills | 97.5K | browser-act: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 172 | [Auto-Updater Skill](https://clawhub.ai/maximeprades/skills/auto-updater) | auto-updater | 97.5K | Auto-Updater Skill: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 173 | [Notion](https://clawhub.ai/notion/skills/notion) | notion | 95.5K | Notion: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 173 | [Notion](https://clawhub.ai/search?q=notion) | notion | 95.5K | Notion: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 174 | [copy-editing](https://www.skills.sh/coreyhaines31/marketingskills/copy-editing) | coreyhaines31/marketingskills | 95.2K | copy-editing: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
-| 175 | [Skill Creator](https://clawhub.ai/skill-creator/skills/skill-creator) | skill-creator | 95.2K | Skill Creator: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 175 | [Skill Creator](https://clawhub.ai/search?q=skill-creator) | skill-creator | 95.2K | Skill Creator: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 176 | [gsap](https://www.skills.sh/heygen-com/hyperframes/gsap) | heygen-com/hyperframes | 93.0K | gsap: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 177 | [slideshow](https://www.skills.sh/heygen-com/hyperframes/slideshow) | heygen-com/hyperframes | 92.7K | slideshow: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 178 | [deploy-to-vercel](https://www.skills.sh/vercel-labs/agent-skills/deploy-to-vercel) | vercel-labs/agent-skills | 92.6K | deploy-to-vercel: скил от Vercel Labs — React, Next.js, платформа Vercel, деплой, оптимизация |
@@ -194,10 +194,10 @@
 | 188 | [canvas-design](https://www.skills.sh/anthropics/skills/canvas-design) | anthropics/skills | 87.4K | canvas-design: Anthropic — создание и работа со скилами для Claude Code, best practices |
 | 189 | [music-to-video](https://www.skills.sh/heygen-com/hyperframes/music-to-video) | heygen-com/hyperframes | 86.7K | music-to-video: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 190 | [polish](https://www.skills.sh/pbakaus/impeccable/polish) | pbakaus/impeccable | 86.5K | polish: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
-| 191 | [Sonoscli](https://clawhub.ai/sonoscli/skills/sonoscli) | sonoscli | 86.3K | Sonoscli: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 191 | [Sonoscli](https://clawhub.ai/search?q=sonoscli) | sonoscli | 86.3K | Sonoscli: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 192 | [Openai Whisper](https://clawhub.ai/steipete/skills/openai-whisper) | openai-whisper | 86.1K | Openai Whisper: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 193 | [convex-quickstart](https://www.skills.sh/get-convex/agent-skills/convex-quickstart) | get-convex/agent-skills | 85.8K | convex-quickstart: UI/UX дизайн — визуальные решения, стиль, композиция, пользовательский опыт |
-| 194 | [Word / DOCX](https://clawhub.ai/word-docx/skills/word-docx) | word-docx | 85.1K | Word / DOCX: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
+| 194 | [Word / DOCX](https://clawhub.ai/search?q=word-docx) | word-docx | 85.1K | Word / DOCX: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
 | 195 | [browser-use](https://www.skills.sh/browser-use/browser-use/browser-use) | browser-use/browser-use | 84.9K | browser-use: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 196 | [critique](https://www.skills.sh/pbakaus/impeccable/critique) | pbakaus/impeccable | 84.0K | critique: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
 | 197 | [API Gateway](https://clawhub.ai/byungkyu/skills/api-gateway) | api-gateway | 83.9K | API Gateway: разработка — код, CI/CD, DevOps, инструменты, best practices |
@@ -205,7 +205,7 @@
 | 199 | [clarify](https://www.skills.sh/pbakaus/impeccable/clarify) | pbakaus/impeccable | 82.5K | clarify: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
 | 200 | [optimize](https://www.skills.sh/pbakaus/impeccable/optimize) | pbakaus/impeccable | 82.4K | optimize: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
 | 201 | [colorize](https://www.skills.sh/pbakaus/impeccable/colorize) | pbakaus/impeccable | 82.2K | colorize: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
-| 202 | [Prismfy Web Search \| Free Google](https://clawhub.ai/prismfy-search/skills/prismfy-search) | prismfy-search | 81.9K | Prismfy Web Search \| Free Google: разработка — код, CI/CD, DevOps, инструменты, best practices |
+| 202 | [Prismfy Web Search \| Free Google](https://clawhub.ai/search?q=prismfy-search) | prismfy-search | 81.9K | Prismfy Web Search \| Free Google: разработка — код, CI/CD, DevOps, инструменты, best practices |
 | 203 | [web-artifacts-builder](https://www.skills.sh/anthropics/skills/web-artifacts-builder) | anthropics/skills | 81.5K | web-artifacts-builder: Anthropic — создание и работа со скилами для Claude Code, best practices |
 | 204 | [Automation Workflows](https://clawhub.ai/jk-0001/skills/automation-workflows) | automation-workflows | 81.4K | Automation Workflows: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 205 | [bolder](https://www.skills.sh/pbakaus/impeccable/bolder) | pbakaus/impeccable | 81.3K | bolder: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
@@ -214,7 +214,7 @@
 | 208 | [distill](https://www.skills.sh/pbakaus/impeccable/distill) | pbakaus/impeccable | 80.7K | distill: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
 | 209 | [vercel-react-view-transitions](https://www.skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions) | vercel-labs/agent-skills | 80.3K | vercel-react-view-transitions: скил от Vercel Labs — React, Next.js, платформа Vercel, деплой, оптимизация |
 | 210 | [quieter](https://www.skills.sh/pbakaus/impeccable/quieter) | pbakaus/impeccable | 79.9K | quieter: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
-| 211 | [Evolver](https://clawhub.ai/evolver/skills/evolver) | evolver | 79.0K | Evolver: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 211 | [Evolver](https://clawhub.ai/search?q=evolver) | evolver | 79.0K | Evolver: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 212 | [site-architecture](https://www.skills.sh/coreyhaines31/marketingskills/site-architecture) | coreyhaines31/marketingskills | 78.7K | site-architecture: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 213 | [browser-act-skill-forge](https://www.skills.sh/browser-act/skills/browser-act-skill-forge) | browser-act/skills | 77.2K | browser-act-skill-forge: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 214 | [sales-enablement](https://www.skills.sh/coreyhaines31/marketingskills/sales-enablement) | coreyhaines31/marketingskills | 77.2K | sales-enablement: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
@@ -225,7 +225,7 @@
 | 219 | [firecrawl-search](https://www.skills.sh/firecrawl/cli/firecrawl-search) | firecrawl/cli | 74.9K | firecrawl-search: Firecrawl — веб-скрапинг, AI-поиск, парсинг, мониторинг сайтов |
 | 220 | [revops](https://www.skills.sh/coreyhaines31/marketingskills/revops) | coreyhaines31/marketingskills | 74.2K | revops: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 221 | [Browser Use](https://clawhub.ai/shawnpana/skills/browser-use) | browser-use | 74.2K | Browser Use: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 222 | [Agent Phone Call](https://clawhub.ai/agent-phone-call/skills/agent-phone-call) | agent-phone-call | 74.0K | Agent Phone Call: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 222 | [Agent Phone Call](https://clawhub.ai/search?q=agent-phone-call) | agent-phone-call | 74.0K | Agent Phone Call: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 223 | [to-spec](https://www.skills.sh/mattpocock/skills/to-spec) | mattpocock/skills | 73.3K | to-spec: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
 | 224 | [firecrawl-crawl](https://www.skills.sh/firecrawl/cli/firecrawl-crawl) | firecrawl/cli | 73.3K | firecrawl-crawl: Firecrawl — веб-скрапинг, AI-поиск, парсинг, мониторинг сайтов |
 | 225 | [firecrawl-agent](https://www.skills.sh/firecrawl/cli/firecrawl-agent) | firecrawl/cli | 73.3K | firecrawl-agent: Firecrawl — веб-скрапинг, AI-поиск, парсинг, мониторинг сайтов |
@@ -243,7 +243,7 @@
 | 237 | [lead-magnets](https://www.skills.sh/coreyhaines31/marketingskills/lead-magnets) | coreyhaines31/marketingskills | 70.2K | lead-magnets: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 238 | [talking-head-recut](https://www.skills.sh/heygen-com/hyperframes/talking-head-recut) | heygen-com/hyperframes | 70.1K | talking-head-recut: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 239 | [three](https://www.skills.sh/heygen-com/hyperframes/three) | heygen-com/hyperframes | 69.9K | three: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
-| 240 | [Feishu Evolver Wrapper](https://clawhub.ai/feishu-evolver-wrapper/skills/feishu-evolver-wrapper) | feishu-evolver-wrapper | 69.7K | Feishu Evolver Wrapper: Lark/Feishu — корпоративная платформа: документы, OKR, согласования, организация работы |
+| 240 | [Feishu Evolver Wrapper](https://clawhub.ai/search?q=feishu-evolver-wrapper) | feishu-evolver-wrapper | 69.7K | Feishu Evolver Wrapper: Lark/Feishu — корпоративная платформа: документы, OKR, согласования, организация работы |
 | 241 | [lottie](https://www.skills.sh/heygen-com/hyperframes/lottie) | heygen-com/hyperframes | 69.6K | lottie: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 242 | [higgsfield-marketplace-cards](https://www.skills.sh/higgsfield-ai/skills/higgsfield-marketplace-cards) | higgsfield-ai/skills | 69.5K | higgsfield-marketplace-cards: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
 | 243 | [waapi](https://www.skills.sh/heygen-com/hyperframes/waapi) | heygen-com/hyperframes | 69.3K | waapi: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
@@ -264,7 +264,7 @@
 | 258 | [customer-research](https://www.skills.sh/coreyhaines31/marketingskills/customer-research) | coreyhaines31/marketingskills | 65.0K | customer-research: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 259 | [hyperframes-keyframes](https://www.skills.sh/heygen-com/hyperframes/hyperframes-keyframes) | heygen-com/hyperframes | 64.4K | hyperframes-keyframes: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 260 | [overdrive](https://www.skills.sh/pbakaus/impeccable/overdrive) | pbakaus/impeccable | 63.8K | overdrive: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
-| 261 | [Elite Longterm Memory](https://clawhub.ai/elite-longterm-memory/skills/elite-longterm-memory) | elite-longterm-memory | 63.6K | Elite Longterm Memory: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 261 | [Elite Longterm Memory](https://clawhub.ai/search?q=elite-longterm-memory) | elite-longterm-memory | 63.6K | Elite Longterm Memory: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 262 | [audit-website](https://www.skills.sh/squirrelscan/skills/audit-website) | squirrelscan/skills | 62.9K | audit-website: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 263 | [python-appservice-deploy](https://www.skills.sh/microsoft/azure-skills/python-appservice-deploy) | microsoft/azure-skills | 62.3K | python-appservice-deploy: Microsoft Azure — облачные сервисы и инфраструктура, настройка, конфигурация, best practices |
 | 264 | [developing-genkit-js](https://www.skills.sh/firebase/agent-skills/developing-genkit-js) | firebase/agent-skills | 62.2K | developing-genkit-js: Firebase: auth, Firestore, hosting, functions, GenKit, security rules |
@@ -310,10 +310,10 @@
 | 304 | [YouTube Watcher](https://clawhub.ai/michaelgathara/skills/youtube-watcher) | youtube-watcher | 54.0K | YouTube Watcher: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 305 | [template-skill](https://www.skills.sh/anthropics/skills/template-skill) | anthropics/skills | 54.0K | template-skill: Anthropic — создание и работа со скилами для Claude Code, best practices |
 | 306 | [harden](https://www.skills.sh/pbakaus/impeccable/harden) | pbakaus/impeccable | 54.0K | harden: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
-| 307 | [Video Frames](https://clawhub.ai/video-frames/skills/video-frames) | video-frames | 54.0K | Video Frames: медиа и контент — создание, обработка, генерация видео, изображений и аудио |
+| 307 | [Video Frames](https://clawhub.ai/search?q=video-frames) | video-frames | 54.0K | Video Frames: медиа и контент — создание, обработка, генерация видео, изображений и аудио |
 | 308 | [google-agents-cli-adk-code](https://www.skills.sh/google/agents-cli/google-agents-cli-adk-code) | google/agents-cli | 53.8K | google-agents-cli-adk-code: разработка — код, CI/CD, DevOps, инструменты, best practices |
 | 309 | [typescript-advanced-types](https://www.skills.sh/wshobson/agents/typescript-advanced-types) | wshobson/agents | 53.7K | typescript-advanced-types: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 310 | [Find Skills Skill](https://clawhub.ai/find-skills-skill/skills/find-skills-skill) | find-skills-skill | 53.7K | Find Skills Skill: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 310 | [Find Skills Skill](https://clawhub.ai/search?q=find-skills-skill) | find-skills-skill | 53.7K | Find Skills Skill: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 311 | [google-agents-cli-workflow](https://www.skills.sh/google/agents-cli/google-agents-cli-workflow) | google/agents-cli | 53.6K | google-agents-cli-workflow: разработка — код, CI/CD, DevOps, инструменты, best practices |
 | 312 | [cross-border-ecommerce](https://www.skills.sh/nexscope-ai/ecommerce-skills/cross-border-ecommerce) | nexscope-ai/ecommerce-skills | 53.2K | cross-border-ecommerce: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 313 | [form-cro](https://www.skills.sh/coreyhaines31/marketingskills/form-cro) | coreyhaines31/marketingskills | 53.0K | form-cro: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
@@ -329,26 +329,26 @@
 | 323 | [react:components](https://www.skills.sh/google-labs-code/stitch-skills/react:components) | google-labs-code/stitch-skills | 50.4K | react:components: Stitch: дизайн-системы, React-компоненты, прототипирование, итерации |
 | 324 | [claude-api](https://www.skills.sh/anthropics/skills/claude-api) | anthropics/skills | 50.2K | claude-api: Anthropic — создание и работа со скилами для Claude Code, best practices |
 | 325 | [obsidian-cli](https://www.skills.sh/kepano/obsidian-skills/obsidian-cli) | kepano/obsidian-skills | 50.1K | obsidian-cli: Obsidian: заметки, Markdown, vault, базы знаний, CLI-инструменты |
-| 326 | [Powerpoint / PPTX](https://clawhub.ai/powerpoint-pptx/skills/powerpoint-pptx) | powerpoint-pptx | 49.7K | Powerpoint / PPTX: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
+| 326 | [Powerpoint / PPTX](https://clawhub.ai/search?q=powerpoint-pptx) | powerpoint-pptx | 49.7K | Powerpoint / PPTX: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
 | 327 | [claude-handoff](https://www.skills.sh/mattpocock/skills/claude-handoff) | mattpocock/skills | 49.6K | claude-handoff: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
 | 328 | [enhance-prompt](https://www.skills.sh/google-labs-code/stitch-skills/enhance-prompt) | google-labs-code/stitch-skills | 49.4K | enhance-prompt: Stitch: дизайн-системы, React-компоненты, прототипирование, итерации |
 | 329 | [developing-genkit-go](https://www.skills.sh/firebase/agent-skills/developing-genkit-go) | firebase/agent-skills | 49.3K | developing-genkit-go: Firebase: auth, Firestore, hosting, functions, GenKit, security rules |
 | 330 | [obsidian-bases](https://www.skills.sh/kepano/obsidian-skills/obsidian-bases) | kepano/obsidian-skills | 49.3K | obsidian-bases: Obsidian: заметки, Markdown, vault, базы знаний, CLI-инструменты |
 | 331 | [imap-smtp-email](https://clawhub.ai/gzlicanyi/skills/imap-smtp-email) | imap-smtp-email | 49.3K | imap-smtp-email: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
-| 332 | [Slack](https://clawhub.ai/slack/skills/slack) | slack | 49.1K | Slack: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 332 | [Slack](https://clawhub.ai/search?q=slack) | slack | 49.1K | Slack: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 333 | [upgrade-stripe](https://www.skills.sh/stripe/ai/upgrade-stripe) | stripe/ai | 48.4K | upgrade-stripe: Stripe: платёжные интеграции, подписки, вебхуки, API, безопасность |
 | 334 | [stitch-loop](https://www.skills.sh/google-labs-code/stitch-skills/stitch-loop) | google-labs-code/stitch-skills | 48.0K | stitch-loop: Stitch: дизайн-системы, React-компоненты, прототипирование, итерации |
-| 335 | [ATXP](https://clawhub.ai/atxp/skills/atxp) | atxp | 47.7K | ATXP: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 336 | [Himalaya](https://clawhub.ai/himalaya/skills/himalaya) | himalaya | 47.7K | Himalaya: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 335 | [ATXP](https://clawhub.ai/search?q=atxp) | atxp | 47.7K | ATXP: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 336 | [Himalaya](https://clawhub.ai/search?q=himalaya) | himalaya | 47.7K | Himalaya: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 337 | [Browser Automation](https://clawhub.ai/peytoncasper/skills/browser-automation) | browser-automation | 47.3K | Browser Automation: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 338 | [competitor-profiling](https://www.skills.sh/coreyhaines31/marketingskills/competitor-profiling) | coreyhaines31/marketingskills | 47.1K | competitor-profiling: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 339 | [native-data-fetching](https://www.skills.sh/expo/skills/native-data-fetching) | expo/skills | 46.8K | native-data-fetching: Expo/React Native: нативная мобильная разработка, деплой, компоненты |
 | 340 | [gws-shared](https://www.skills.sh/googleworkspace/cli/gws-shared) | googleworkspace/cli | 46.6K | gws-shared: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
-| 341 | [Tavily Search](https://clawhub.ai/liang-tavily-search/skills/liang-tavily-search) | liang-tavily-search | 46.4K | Tavily Search: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 341 | [Tavily Search](https://clawhub.ai/search?q=liang-tavily-search) | liang-tavily-search | 46.4K | Tavily Search: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 342 | [compress](https://www.skills.sh/juliusbrussee/caveman/compress) | juliusbrussee/caveman | 46.4K | compress: Caveman — простое объяснение сложного, без жаргона, для всех |
-| 343 | [News Summary](https://clawhub.ai/news-summary/skills/news-summary) | news-summary | 46.1K | News Summary: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 343 | [News Summary](https://clawhub.ai/search?q=news-summary) | news-summary | 46.1K | News Summary: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 344 | [community-marketing](https://www.skills.sh/coreyhaines31/marketingskills/community-marketing) | coreyhaines31/marketingskills | 45.7K | community-marketing: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
-| 345 | [Self Improving Agent](https://clawhub.ai/xiucheng-self-improving-agent/skills/xiucheng-self-improving-agent) | xiucheng-self-improving-agent | 45.5K | Self Improving Agent: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 345 | [Self Improving Agent](https://clawhub.ai/search?q=xiucheng-self-improving-agent) | xiucheng-self-improving-agent | 45.5K | Self Improving Agent: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 346 | [Memory Setup](https://clawhub.ai/jrbobbyhansen-pixel/skills/memory-setup) | memory-setup | 45.4K | Memory Setup: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 347 | [stripe-projects](https://www.skills.sh/stripe/ai/stripe-projects) | stripe/ai | 45.4K | stripe-projects: Stripe: платёжные интеграции, подписки, вебхуки, API, безопасность |
 | 348 | [gws-calendar](https://www.skills.sh/googleworkspace/cli/gws-calendar) | googleworkspace/cli | 45.3K | gws-calendar: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
@@ -357,17 +357,17 @@
 | 351 | [agentix-ceo](https://www.skills.sh/agentix-cloud/skills/agentix-ceo) | agentix-cloud/skills | 44.9K | agentix-ceo: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 352 | [agently-mail](https://www.skills.sh/site/agent.qq.com/agently-mail) | site/agent.qq.com | 44.9K | agently-mail: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 353 | [shadcn-ui](https://www.skills.sh/google-labs-code/stitch-skills/shadcn-ui) | google-labs-code/stitch-skills | 44.9K | shadcn-ui: Stitch: дизайн-системы, React-компоненты, прототипирование, итерации |
-| 354 | [Markdown Converter](https://clawhub.ai/markdown-converter/skills/markdown-converter) | markdown-converter | 44.7K | Markdown Converter: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 354 | [Markdown Converter](https://clawhub.ai/search?q=markdown-converter) | markdown-converter | 44.7K | Markdown Converter: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 355 | [image](https://www.skills.sh/coreyhaines31/marketingskills/image) | coreyhaines31/marketingskills | 44.4K | image: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 356 | [defuddle](https://www.skills.sh/kepano/obsidian-skills/defuddle) | kepano/obsidian-skills | 44.4K | defuddle: Obsidian: заметки, Markdown, vault, базы знаний, CLI-инструменты |
 | 357 | [firecrawl-parse](https://www.skills.sh/firecrawl/cli/firecrawl-parse) | firecrawl/cli | 44.3K | firecrawl-parse: Firecrawl — веб-скрапинг, AI-поиск, парсинг, мониторинг сайтов |
-| 358 | [Playwright MCP](https://clawhub.ai/playwright-mcp/skills/playwright-mcp) | playwright-mcp | 44.2K | Playwright MCP: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 358 | [Playwright MCP](https://clawhub.ai/search?q=playwright-mcp) | playwright-mcp | 44.2K | Playwright MCP: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 359 | [video](https://www.skills.sh/coreyhaines31/marketingskills/video) | coreyhaines31/marketingskills | 44.2K | video: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 360 | [directory-submissions](https://www.skills.sh/coreyhaines31/marketingskills/directory-submissions) | coreyhaines31/marketingskills | 44.2K | directory-submissions: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
-| 361 | [Tavily AI Search](https://clawhub.ai/tavily/skills/tavily) | tavily | 43.8K | Tavily AI Search: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 361 | [Tavily AI Search](https://clawhub.ai/search?q=tavily) | tavily | 43.8K | Tavily AI Search: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 362 | [Blogwatcher](https://clawhub.ai/steipete/skills/blogwatcher) | blogwatcher | 43.7K | Blogwatcher: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 363 | [expo-tailwind-setup](https://www.skills.sh/expo/skills/expo-tailwind-setup) | expo/skills | 43.6K | expo-tailwind-setup: Expo/React Native: нативная мобильная разработка, деплой, компоненты |
-| 364 | [Session-logs](https://clawhub.ai/session-logs/skills/session-logs) | session-logs | 43.5K | Session-logs: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 364 | [Session-logs](https://clawhub.ai/search?q=session-logs) | session-logs | 43.5K | Session-logs: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 365 | [decision-mapping](https://www.skills.sh/mattpocock/skills/decision-mapping) | mattpocock/skills | 43.4K | decision-mapping: скил от Matt Pocock — TypeScript, архитектура, code review, TDD, паттерны |
 | 366 | [wind-mcp-skill](https://www.skills.sh/wind-information-co-ltd/wind-skills/wind-mcp-skill) | wind-information-co-ltd/wind-skills | 43.2K | wind-mcp-skill: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 367 | [make-interfaces-feel-better](https://www.skills.sh/jakubkrehel/make-interfaces-feel-better/make-interfaces-feel-better) | jakubkrehel/make-interfaces-feel-better | 43.2K | make-interfaces-feel-better: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
@@ -375,22 +375,22 @@
 | 369 | [gws-sheets](https://www.skills.sh/googleworkspace/cli/gws-sheets) | googleworkspace/cli | 42.9K | gws-sheets: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
 | 370 | [upgrading-expo](https://www.skills.sh/expo/skills/upgrading-expo) | expo/skills | 42.6K | upgrading-expo: Expo/React Native: нативная мобильная разработка, деплой, компоненты |
 | 371 | [expo-dev-client](https://www.skills.sh/expo/skills/expo-dev-client) | expo/skills | 42.6K | expo-dev-client: Expo/React Native: нативная мобильная разработка, деплой, компоненты |
-| 372 | [Clawdbot Documentation Expert](https://clawhub.ai/clawddocs/skills/clawddocs) | clawddocs | 42.6K | Clawdbot Documentation Expert: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
-| 373 | [Trello](https://clawhub.ai/trello/skills/trello) | trello | 41.9K | Trello: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 372 | [Clawdbot Documentation Expert](https://clawhub.ai/search?q=clawddocs) | clawddocs | 42.6K | Clawdbot Documentation Expert: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
+| 373 | [Trello](https://clawhub.ai/search?q=trello) | trello | 41.9K | Trello: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 374 | [ai-sdk](https://www.skills.sh/vercel/ai/ai-sdk) | vercel/ai | 41.1K | ai-sdk: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 375 | [expo-deployment](https://www.skills.sh/expo/skills/expo-deployment) | expo/skills | 40.6K | expo-deployment: Expo/React Native: нативная мобильная разработка, деплой, компоненты |
-| 376 | [SuperDesign](https://clawhub.ai/superdesign/skills/superdesign) | superdesign | 40.1K | SuperDesign: UI/UX дизайн — визуальные решения, стиль, композиция, пользовательский опыт |
-| 377 | [ByteRover](https://clawhub.ai/byterover/skills/byterover) | byterover | 40.0K | ByteRover: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 376 | [SuperDesign](https://clawhub.ai/search?q=superdesign) | superdesign | 40.1K | SuperDesign: UI/UX дизайн — визуальные решения, стиль, композиция, пользовательский опыт |
+| 377 | [ByteRover](https://clawhub.ai/search?q=byterover) | byterover | 40.0K | ByteRover: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 378 | [review-animations](https://www.skills.sh/emilkowalski/skills/review-animations) | emilkowalski/skills | 39.9K | review-animations: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 379 | [nodejs-backend-patterns](https://www.skills.sh/wshobson/agents/nodejs-backend-patterns) | wshobson/agents | 39.8K | nodejs-backend-patterns: разработка — код, CI/CD, DevOps, инструменты, best practices |
 | 380 | [arrange](https://www.skills.sh/pbakaus/impeccable/arrange) | pbakaus/impeccable | 39.8K | arrange: Impeccable — дизайн-ревью: отступы, типографика, анимации, UI-детали |
 | 381 | [expo-cicd-workflows](https://www.skills.sh/expo/skills/expo-cicd-workflows) | expo/skills | 39.6K | expo-cicd-workflows: Expo/React Native: нативная мобильная разработка, деплой, компоненты |
-| 382 | [Proactive Agent Lite](https://clawhub.ai/proactive-agent-lite/skills/proactive-agent-lite) | proactive-agent-lite | 39.5K | Proactive Agent Lite: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 382 | [Proactive Agent Lite](https://clawhub.ai/search?q=proactive-agent-lite) | proactive-agent-lite | 39.5K | Proactive Agent Lite: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 383 | [git-commit](https://www.skills.sh/github/awesome-copilot/git-commit) | github/awesome-copilot | 39.1K | git-commit: разработка — код, CI/CD, DevOps, инструменты, best practices |
 | 384 | [Web Search](https://clawhub.ai/billyutw/skills/web-search) | web-search | 39.0K | Web Search: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 385 | [pexo-agent](https://www.skills.sh/pexoai/pexo-skills/pexo-agent) | pexoai/pexo-skills | 38.9K | pexo-agent: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 386 | [Discord](https://clawhub.ai/discord/skills/discord) | discord | 38.8K | Discord: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 387 | [Skill Finder Cn](https://clawhub.ai/skill-finder-cn/skills/skill-finder-cn) | skill-finder-cn | 38.6K | Skill Finder Cn: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 386 | [Discord](https://clawhub.ai/search?q=discord) | discord | 38.8K | Discord: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 387 | [Skill Finder Cn](https://clawhub.ai/search?q=skill-finder-cn) | skill-finder-cn | 38.6K | Skill Finder Cn: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 388 | [Model Usage](https://clawhub.ai/steipete/skills/model-usage) | model-usage | 38.6K | Model Usage: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 389 | [humanizer-zh](https://www.skills.sh/op7418/humanizer-zh/humanizer-zh) | op7418/humanizer-zh | 38.5K | humanizer-zh: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 390 | [Data Analysis](https://clawhub.ai/ivangdavila/skills/data-analysis) | data-analysis | 38.3K | Data Analysis: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
@@ -398,7 +398,7 @@
 | 392 | [huashu-design](https://www.skills.sh/alchaincyf/huashu-design/huashu-design) | alchaincyf/huashu-design | 38.1K | huashu-design: UI/UX дизайн — визуальные решения, стиль, композиция, пользовательский опыт |
 | 393 | [expo-api-routes](https://www.skills.sh/expo/skills/expo-api-routes) | expo/skills | 37.6K | expo-api-routes: Expo/React Native: нативная мобильная разработка, деплой, компоненты |
 | 394 | [Clawdhub](https://clawhub.ai/steipete/skills/clawdhub) | clawdhub | 37.5K | Clawdhub: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 395 | [Playwright (Automation + MCP + Scraper)](https://clawhub.ai/playwright/skills/playwright) | playwright | 37.4K | Playwright (Automation + MCP + Scraper): инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 395 | [Playwright (Automation + MCP + Scraper)](https://clawhub.ai/search?q=playwright) | playwright | 37.4K | Playwright (Automation + MCP + Scraper): инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 396 | [planning-with-files](https://www.skills.sh/othmanadi/planning-with-files/planning-with-files) | othmanadi/planning-with-files | 37.4K | planning-with-files: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 397 | [co-marketing](https://www.skills.sh/coreyhaines31/marketingskills/co-marketing) | coreyhaines31/marketingskills | 37.1K | co-marketing: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 398 | [gws-sheets-read](https://www.skills.sh/googleworkspace/cli/gws-sheets-read) | googleworkspace/cli | 37.0K | gws-sheets-read: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
@@ -407,7 +407,7 @@
 | 401 | [firebase-firestore-standard](https://www.skills.sh/firebase/agent-skills/firebase-firestore-standard) | firebase/agent-skills | 36.7K | firebase-firestore-standard: Firebase: auth, Firestore, hosting, functions, GenKit, security rules |
 | 402 | [cro](https://www.skills.sh/coreyhaines31/marketingskills/cro) | coreyhaines31/marketingskills | 36.7K | cro: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 403 | [gws-docs-write](https://www.skills.sh/googleworkspace/cli/gws-docs-write) | googleworkspace/cli | 36.5K | gws-docs-write: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
-| 404 | [UI/UX Pro Max](https://clawhub.ai/ui-ux-pro-max/skills/ui-ux-pro-max) | ui-ux-pro-max | 36.5K | UI/UX Pro Max: UI/UX дизайн — визуальные решения, стиль, композиция, пользовательский опыт |
+| 404 | [UI/UX Pro Max](https://clawhub.ai/search?q=ui-ux-pro-max) | ui-ux-pro-max | 36.5K | UI/UX Pro Max: UI/UX дизайн — визуальные решения, стиль, композиция, пользовательский опыт |
 | 405 | [AgentMail](https://clawhub.ai/adboio/skills/agentmail) | agentmail | 36.5K | AgentMail: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 406 | [figma](https://www.skills.sh/heygen-com/hyperframes/figma) | heygen-com/hyperframes | 36.4K | figma: HyperFrames от HeyGen — AI-видео, анимации, motion-дизайн, шаблоны |
 | 407 | [gws-calendar-agenda](https://www.skills.sh/googleworkspace/cli/gws-calendar-agenda) | googleworkspace/cli | 36.4K | gws-calendar-agenda: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
@@ -419,25 +419,25 @@
 | 413 | [firebase-firestore-enterprise-native-mode](https://www.skills.sh/firebase/agent-skills/firebase-firestore-enterprise-native-mode) | firebase/agent-skills | 35.8K | firebase-firestore-enterprise-native-mode: Firebase: auth, Firestore, hosting, functions, GenKit, security rules |
 | 414 | [cloudflare](https://www.skills.sh/cloudflare/skills/cloudflare) | cloudflare/skills | 35.7K | cloudflare: Cloudflare: Workers, Pages, R2, D1, KV, оптимизация, кэширование |
 | 415 | [value](https://www.skills.sh/hugmouse/skills/value) | hugmouse/skills | 35.5K | value: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 416 | [Gemini](https://clawhub.ai/gemini/skills/gemini) | gemini | 35.5K | Gemini: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 417 | [AnySearch MCP](https://clawhub.ai/anysearch-mcp/skills/anysearch-mcp) | anysearch-mcp | 35.5K | AnySearch MCP: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 416 | [Gemini](https://clawhub.ai/search?q=gemini) | gemini | 35.5K | Gemini: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 417 | [AnySearch MCP](https://clawhub.ai/search?q=anysearch-mcp) | anysearch-mcp | 35.5K | AnySearch MCP: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 418 | [gsap-core](https://www.skills.sh/greensock/gsap-skills/gsap-core) | greensock/gsap-skills | 35.4K | gsap-core: GSAP — core: веб-анимации и motion-дизайн |
 | 419 | [gws-calendar-insert](https://www.skills.sh/googleworkspace/cli/gws-calendar-insert) | googleworkspace/cli | 35.3K | gws-calendar-insert: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
 | 420 | [seo-geo](https://www.skills.sh/resciencelab/opc-skills/seo-geo) | resciencelab/opc-skills | 35.3K | seo-geo: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
 | 421 | [analytics](https://www.skills.sh/coreyhaines31/marketingskills/analytics) | coreyhaines31/marketingskills | 35.0K | analytics: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 422 | [golang-code-style](https://www.skills.sh/samber/cc-skills-golang/golang-code-style) | samber/cc-skills-golang | 34.9K | golang-code-style: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
-| 423 | [Stock Watcher](https://clawhub.ai/stock-watcher/skills/stock-watcher) | stock-watcher | 34.9K | Stock Watcher: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 423 | [Stock Watcher](https://clawhub.ai/search?q=stock-watcher) | stock-watcher | 34.9K | Stock Watcher: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 424 | [Deep Research Pro](https://clawhub.ai/parags/skills/deep-research-pro) | deep-research-pro | 34.8K | Deep Research Pro: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 425 | [pricing](https://www.skills.sh/coreyhaines31/marketingskills/pricing) | coreyhaines31/marketingskills | 34.6K | pricing: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 426 | [golang-error-handling](https://www.skills.sh/samber/cc-skills-golang/golang-error-handling) | samber/cc-skills-golang | 34.5K | golang-error-handling: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
-| 427 | [Using Superpowers](https://clawhub.ai/using-superpowers/skills/using-superpowers) | using-superpowers | 34.5K | Using Superpowers: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 427 | [Using Superpowers](https://clawhub.ai/search?q=using-superpowers) | using-superpowers | 34.5K | Using Superpowers: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 428 | [ads](https://www.skills.sh/coreyhaines31/marketingskills/ads) | coreyhaines31/marketingskills | 34.4K | ads: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 429 | [golang-performance](https://www.skills.sh/samber/cc-skills-golang/golang-performance) | samber/cc-skills-golang | 34.2K | golang-performance: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 430 | [golang-design-patterns](https://www.skills.sh/samber/cc-skills-golang/golang-design-patterns) | samber/cc-skills-golang | 34.2K | golang-design-patterns: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 431 | [golang-testing](https://www.skills.sh/samber/cc-skills-golang/golang-testing) | samber/cc-skills-golang | 34.2K | golang-testing: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 432 | [n8n workflow automation](https://clawhub.ai/kowl64/skills/n8n-workflow-automation) | n8n-workflow-automation | 34.1K | n8n workflow automation: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 433 | [firebase-ai-logic](https://www.skills.sh/firebase/agent-skills/firebase-ai-logic) | firebase/agent-skills | 34.1K | firebase-ai-logic: Firebase: auth, Firestore, hosting, functions, GenKit, security rules |
-| 434 | [Qmd](https://clawhub.ai/qmd/skills/qmd) | qmd | 34.0K | Qmd: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 434 | [Qmd](https://clawhub.ai/search?q=qmd) | qmd | 34.0K | Qmd: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 435 | [emails](https://www.skills.sh/coreyhaines31/marketingskills/emails) | coreyhaines31/marketingskills | 34.0K | emails: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 436 | [golang-security](https://www.skills.sh/samber/cc-skills-golang/golang-security) | samber/cc-skills-golang | 33.9K | golang-security: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 437 | [gws-gmail-triage](https://www.skills.sh/googleworkspace/cli/gws-gmail-triage) | googleworkspace/cli | 33.9K | gws-gmail-triage: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
@@ -458,7 +458,7 @@
 | 452 | [seo](https://www.skills.sh/addyosmani/web-quality-skills/seo) | addyosmani/web-quality-skills | 33.2K | seo: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
 | 453 | [description: 将用户讲稿一键生成乔布斯风极简科技感竖屏HTML演示稿。当用户需要生成PPT、演示文稿、Slides、幻灯片，或要求科技风/极简风/乔布斯风格的演示时触发此技能。输出为单个可直接运行的HTML文件。](https://clawhub.ai/wwlyzzyorg/skills/ppt-generator) | ppt-generator | 33.2K | description: 将用户讲稿一键生成乔布斯风极简科技感竖屏HTML演示稿。当用户需要生成PPT、演示文稿、Slides、幻灯片，或要求科技风/极简风/乔布斯风格的演示时触发此技能。输出为单个可直接运行的HTML文件。: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизаци |
 | 454 | [golang-popular-libraries](https://www.skills.sh/samber/cc-skills-golang/golang-popular-libraries) | samber/cc-skills-golang | 33.1K | golang-popular-libraries: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
-| 455 | [Docker Essentials](https://clawhub.ai/docker-essentials/skills/docker-essentials) | docker-essentials | 33.0K | Docker Essentials: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
+| 455 | [Docker Essentials](https://clawhub.ai/search?q=docker-essentials) | docker-essentials | 33.0K | Docker Essentials: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
 | 456 | [golang-cli](https://www.skills.sh/samber/cc-skills-golang/golang-cli) | samber/cc-skills-golang | 33.0K | golang-cli: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 457 | [golang-grpc](https://www.skills.sh/samber/cc-skills-golang/golang-grpc) | samber/cc-skills-golang | 33.0K | golang-grpc: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 458 | [golang-benchmark](https://www.skills.sh/samber/cc-skills-golang/golang-benchmark) | samber/cc-skills-golang | 32.9K | golang-benchmark: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
@@ -477,28 +477,28 @@
 | 471 | [ckm:design](https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm:design) | nextlevelbuilder/ui-ux-pro-max-skill | 32.5K | ckm:design: UI/UX Pro Max — дизайн-системы, компоненты, стили, презентации |
 | 472 | [golang-samber-ro](https://www.skills.sh/samber/cc-skills-golang/golang-samber-ro) | samber/cc-skills-golang | 32.5K | golang-samber-ro: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 473 | [golang-samber-hot](https://www.skills.sh/samber/cc-skills-golang/golang-samber-hot) | samber/cc-skills-golang | 32.5K | golang-samber-hot: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
-| 474 | [1password](https://clawhub.ai/1password/skills/1password) | 1password | 32.5K | 1password: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 474 | [1password](https://clawhub.ai/search?q=1password) | 1password | 32.5K | 1password: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 475 | [ckm:ui-styling](https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm:ui-styling) | nextlevelbuilder/ui-ux-pro-max-skill | 32.4K | ckm:ui-styling: UI/UX Pro Max — дизайн-системы, компоненты, стили, презентации |
-| 476 | [Web Search by Exa](https://clawhub.ai/web-search-exa/skills/web-search-exa) | web-search-exa | 32.3K | Web Search by Exa: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 476 | [Web Search by Exa](https://clawhub.ai/search?q=web-search-exa) | web-search-exa | 32.3K | Web Search by Exa: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 477 | [signup](https://www.skills.sh/coreyhaines31/marketingskills/signup) | coreyhaines31/marketingskills | 32.2K | signup: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 478 | [free-tools](https://www.skills.sh/coreyhaines31/marketingskills/free-tools) | coreyhaines31/marketingskills | 32.2K | free-tools: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 479 | [gws-tasks](https://www.skills.sh/googleworkspace/cli/gws-tasks) | googleworkspace/cli | 32.1K | gws-tasks: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
 | 480 | [referrals](https://www.skills.sh/coreyhaines31/marketingskills/referrals) | coreyhaines31/marketingskills | 32.1K | referrals: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 481 | [ckm:brand](https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm:brand) | nextlevelbuilder/ui-ux-pro-max-skill | 32.0K | ckm:brand: UI/UX Pro Max — дизайн-системы, компоненты, стили, презентации |
 | 482 | [ckm:banner-design](https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm:banner-design) | nextlevelbuilder/ui-ux-pro-max-skill | 32.0K | ckm:banner-design: UI/UX Pro Max — дизайн-системы, компоненты, стили, презентации |
-| 483 | [Agent Memory](https://clawhub.ai/agent-memory/skills/agent-memory) | agent-memory | 32.0K | Agent Memory: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 483 | [Agent Memory](https://clawhub.ai/search?q=agent-memory) | agent-memory | 32.0K | Agent Memory: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 484 | [self-improving-agent](https://www.skills.sh/charon-fan/agent-playbook/self-improving-agent) | charon-fan/agent-playbook | 31.9K | self-improving-agent: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 485 | [popups](https://www.skills.sh/coreyhaines31/marketingskills/popups) | coreyhaines31/marketingskills | 31.9K | popups: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 486 | [gsap-plugins](https://www.skills.sh/greensock/gsap-skills/gsap-plugins) | greensock/gsap-skills | 31.9K | gsap-plugins: GSAP — plugins: веб-анимации и motion-дизайн |
 | 487 | [ckm:slides](https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm:slides) | nextlevelbuilder/ui-ux-pro-max-skill | 31.9K | ckm:slides: UI/UX Pro Max — дизайн-системы, компоненты, стили, презентации |
 | 488 | [paywalls](https://www.skills.sh/coreyhaines31/marketingskills/paywalls) | coreyhaines31/marketingskills | 31.9K | paywalls: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
-| 489 | [OpenClaw Backup](https://clawhub.ai/openclaw-backup/skills/openclaw-backup) | openclaw-backup | 31.8K | OpenClaw Backup: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 489 | [OpenClaw Backup](https://clawhub.ai/search?q=openclaw-backup) | openclaw-backup | 31.8K | OpenClaw Backup: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 490 | [aso](https://www.skills.sh/coreyhaines31/marketingskills/aso) | coreyhaines31/marketingskills | 31.7K | aso: маркетинговый инструмент: SEO, контент, копирайтинг, CRO, email-кампании, аналитика |
 | 491 | [baoyu-post-to-wechat](https://www.skills.sh/jimliu/baoyu-skills/baoyu-post-to-wechat) | jimliu/baoyu-skills | 31.4K | baoyu-post-to-wechat: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 492 | [Baidu Wenku AIPPT](https://clawhub.ai/ai-ppt-generator/skills/ai-ppt-generator) | ai-ppt-generator | 31.4K | Baidu Wenku AIPPT: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 492 | [Baidu Wenku AIPPT](https://clawhub.ai/search?q=ai-ppt-generator) | ai-ppt-generator | 31.4K | Baidu Wenku AIPPT: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
 | 493 | [gsap-utils](https://www.skills.sh/greensock/gsap-skills/gsap-utils) | greensock/gsap-skills | 31.3K | gsap-utils: GSAP — utils: веб-анимации и motion-дизайн |
-| 494 | [healthcheck](https://clawhub.ai/healthcheck/skills/healthcheck) | healthcheck | 31.2K | healthcheck: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
-| 495 | [Caldav Calendar](https://clawhub.ai/caldav-calendar/skills/caldav-calendar) | caldav-calendar | 31.2K | Caldav Calendar: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
+| 494 | [healthcheck](https://clawhub.ai/search?q=healthcheck) | healthcheck | 31.2K | healthcheck: инструмент для AI-агента — автоматизация, интеграции, работа с данными и сервисами |
+| 495 | [Caldav Calendar](https://clawhub.ai/search?q=caldav-calendar) | caldav-calendar | 31.2K | Caldav Calendar: документы и продуктивность — работа с контентом, отчёты, офисные форматы, автоматизация |
 | 496 | [golang-swagger](https://www.skills.sh/samber/cc-skills-golang/golang-swagger) | samber/cc-skills-golang | 31.1K | golang-swagger: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 497 | [golang-graphql](https://www.skills.sh/samber/cc-skills-golang/golang-graphql) | samber/cc-skills-golang | 31.1K | golang-graphql: Golang — библиотеки, утилиты, инструменты для Go-разработчиков |
 | 498 | [gws-slides](https://www.skills.sh/googleworkspace/cli/gws-slides) | googleworkspace/cli | 31.1K | gws-slides: Google Workspace: Gmail, Calendar, Drive, Docs, Sheets из командной строки |
